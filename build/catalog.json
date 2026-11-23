@@ -1,30 +1,23 @@
 [
     {
-        "album": "wer",
-        "artist": "z",
-        "condition": "Хорошее",
-        "genre": "ggg",
-        "year": 2000
-    },
-    {
-        "album": "ru",
-        "artist": "bfg",
-        "condition": "Плохое",
-        "genre": "b",
-        "year": 2000
-    },
-    {
-        "album": "fhdn",
-        "artist": "ghgf",
+        "album": "Gruppa Krovi",
+        "artist": "Kino",
         "condition": "Отличное",
-        "genre": "ncn",
-        "year": 1999
+        "genre": "Post-punk",
+        "year": 1988
     },
     {
-        "album": "ur",
-        "artist": "tkt",
+        "album": "Vyhoda Net",
+        "artist": "Splin",
         "condition": "Хорошее",
-        "genre": "ru",
-        "year": 2000
+        "genre": "Alternative Rock",
+        "year": 1994
+    },
+    {
+        "album": "Morskayo",
+        "artist": "Mumiy Troll",
+        "condition": "Удовлетворительное",
+        "genre": "Pop-Rock",
+        "year": 1996
     }
 ]
