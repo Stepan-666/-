@@ -1,0 +1,30 @@
+[
+    {
+        "album": "wer",
+        "artist": "z",
+        "condition": "Хорошее",
+        "genre": "ggg",
+        "year": 2000
+    },
+    {
+        "album": "ru",
+        "artist": "bfg",
+        "condition": "Плохое",
+        "genre": "b",
+        "year": 2000
+    },
+    {
+        "album": "fhdn",
+        "artist": "ghgf",
+        "condition": "Отличное",
+        "genre": "ncn",
+        "year": 1999
+    },
+    {
+        "album": "ur",
+        "artist": "tkt",
+        "condition": "Хорошее",
+        "genre": "ru",
+        "year": 2000
+    }
+]

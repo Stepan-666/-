@@ -1,0 +1,5 @@
+/home/ubuntu/kyrsah/build/CMakeFiles/kyrsah.dir
+/home/ubuntu/kyrsah/build/CMakeFiles/edit_cache.dir
+/home/ubuntu/kyrsah/build/CMakeFiles/rebuild_cache.dir
+/home/ubuntu/kyrsah/build/CMakeFiles/kyrsah_autogen_timestamp_deps.dir
+/home/ubuntu/kyrsah/build/CMakeFiles/kyrsah_autogen.dir
