@@ -69,9 +69,8 @@ include CMakeFiles/kyrsah_autogen.dir/progress.make
 CMakeFiles/kyrsah_autogen: kyrsah_autogen/timestamp
 
 kyrsah_autogen/timestamp: /usr/lib/qt6/libexec/moc
-kyrsah_autogen/timestamp: /usr/lib/qt6/libexec/uic
 kyrsah_autogen/timestamp: CMakeFiles/kyrsah_autogen.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ubuntu/kyrsah/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC and UIC for target kyrsah"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ubuntu/kyrsah/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC for target kyrsah"
 	/usr/bin/cmake -E cmake_autogen /home/ubuntu/kyrsah/build/CMakeFiles/kyrsah_autogen.dir/AutogenInfo.json ""
 	/usr/bin/cmake -E touch /home/ubuntu/kyrsah/build/kyrsah_autogen/timestamp
 

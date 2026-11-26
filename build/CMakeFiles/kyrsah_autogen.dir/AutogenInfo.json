@@ -182,21 +182,9 @@
 	"HEADERS" : 
 	[
 		[
-			"/home/ubuntu/kyrsah/src/catalog.hpp",
-			"MU",
-			"UVLADIE3JM/moc_catalog.cpp",
-			null
-		],
-		[
 			"/home/ubuntu/kyrsah/src/mainwindow.hpp",
-			"MU",
+			"Mu",
 			"UVLADIE3JM/moc_mainwindow.cpp",
-			null
-		],
-		[
-			"/home/ubuntu/kyrsah/src/vinyl.hpp",
-			"MU",
-			"UVLADIE3JM/moc_vinyl.cpp",
 			null
 		]
 	],
@@ -239,6 +227,7 @@
 	"MOC_PREDEFS_CMD" : 
 	[
 		"/usr/bin/c++",
+		"-std=gnu++17",
 		"-dM",
 		"-E",
 		"-c",
@@ -246,25 +235,19 @@
 	],
 	"MOC_PREDEFS_FILE" : "/home/ubuntu/kyrsah/build/kyrsah_autogen/moc_predefs.h",
 	"MOC_RELAXED_MODE" : false,
-	"MOC_SKIP" : [],
+	"MOC_SKIP" : [ "/home/ubuntu/kyrsah/build/vinyl_lib_autogen/mocs_compilation.cpp" ],
 	"MULTI_CONFIG" : false,
 	"PARALLEL" : 6,
 	"PARSE_CACHE_FILE" : "/home/ubuntu/kyrsah/build/CMakeFiles/kyrsah_autogen.dir/ParseCache.txt",
 	"QT_MOC_EXECUTABLE" : "/usr/lib/qt6/libexec/moc",
-	"QT_UIC_EXECUTABLE" : "/usr/lib/qt6/libexec/uic",
+	"QT_UIC_EXECUTABLE" : "",
 	"QT_VERSION_MAJOR" : 6,
 	"QT_VERSION_MINOR" : 4,
 	"SETTINGS_FILE" : "/home/ubuntu/kyrsah/build/CMakeFiles/kyrsah_autogen.dir/AutogenUsed.txt",
 	"SOURCES" : 
 	[
-		[ "/home/ubuntu/kyrsah/src/catalog.cpp", "MU", null ],
-		[ "/home/ubuntu/kyrsah/src/main.cpp", "MU", null ],
-		[ "/home/ubuntu/kyrsah/src/mainwindow.cpp", "MU", null ],
-		[ "/home/ubuntu/kyrsah/src/vinyl.cpp", "MU", null ]
+		[ "/home/ubuntu/kyrsah/src/main.cpp", "Mu", null ],
+		[ "/home/ubuntu/kyrsah/src/mainwindow.cpp", "Mu", null ]
 	],
-	"UIC_OPTIONS" : [],
-	"UIC_SEARCH_PATHS" : [],
-	"UIC_SKIP" : [],
-	"UIC_UI_FILES" : [],
 	"VERBOSITY" : 0
 }

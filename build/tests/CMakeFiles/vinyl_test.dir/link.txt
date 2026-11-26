@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/vinyl_test.dir/vinyl_test_autogen/mocs_compilation.cpp.o CMakeFiles/vinyl_test.dir/vinyl_tests_src/main.cpp.o CMakeFiles/vinyl_test.dir/vinyl_tests_src/vinyl_tests.cpp.o -o vinyl_test  /usr/lib/x86_64-linux-gnu/libQt6Test.so.6.4.2 ../libvinyl_lib.a /usr/lib/x86_64-linux-gnu/libQt6Core.so.6.4.2 

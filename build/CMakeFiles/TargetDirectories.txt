@@ -1,5 +1,13 @@
+/home/ubuntu/kyrsah/build/CMakeFiles/vinyl_lib.dir
 /home/ubuntu/kyrsah/build/CMakeFiles/kyrsah.dir
 /home/ubuntu/kyrsah/build/CMakeFiles/edit_cache.dir
 /home/ubuntu/kyrsah/build/CMakeFiles/rebuild_cache.dir
+/home/ubuntu/kyrsah/build/CMakeFiles/vinyl_lib_autogen_timestamp_deps.dir
+/home/ubuntu/kyrsah/build/CMakeFiles/vinyl_lib_autogen.dir
 /home/ubuntu/kyrsah/build/CMakeFiles/kyrsah_autogen_timestamp_deps.dir
 /home/ubuntu/kyrsah/build/CMakeFiles/kyrsah_autogen.dir
+/home/ubuntu/kyrsah/build/tests/CMakeFiles/vinyl_test.dir
+/home/ubuntu/kyrsah/build/tests/CMakeFiles/edit_cache.dir
+/home/ubuntu/kyrsah/build/tests/CMakeFiles/rebuild_cache.dir
+/home/ubuntu/kyrsah/build/tests/CMakeFiles/vinyl_test_autogen_timestamp_deps.dir
+/home/ubuntu/kyrsah/build/tests/CMakeFiles/vinyl_test_autogen.dir

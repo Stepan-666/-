@@ -70,9 +70,8 @@ include CMakeFiles/kyrsah.dir/progress.make
 include CMakeFiles/kyrsah.dir/flags.make
 
 kyrsah_autogen/timestamp: /usr/lib/qt6/libexec/moc
-kyrsah_autogen/timestamp: /usr/lib/qt6/libexec/uic
 kyrsah_autogen/timestamp: CMakeFiles/kyrsah.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ubuntu/kyrsah/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC and UIC for target kyrsah"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ubuntu/kyrsah/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC for target kyrsah"
 	/usr/bin/cmake -E cmake_autogen /home/ubuntu/kyrsah/build/CMakeFiles/kyrsah_autogen.dir/AutogenInfo.json ""
 	/usr/bin/cmake -E touch /home/ubuntu/kyrsah/build/kyrsah_autogen/timestamp
 
@@ -90,24 +89,10 @@ CMakeFiles/kyrsah.dir/kyrsah_autogen/mocs_compilation.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/kyrsah.dir/kyrsah_autogen/mocs_compilation.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ubuntu/kyrsah/build/kyrsah_autogen/mocs_compilation.cpp -o CMakeFiles/kyrsah.dir/kyrsah_autogen/mocs_compilation.cpp.s
 
-CMakeFiles/kyrsah.dir/src/catalog.cpp.o: CMakeFiles/kyrsah.dir/flags.make
-CMakeFiles/kyrsah.dir/src/catalog.cpp.o: /home/ubuntu/kyrsah/src/catalog.cpp
-CMakeFiles/kyrsah.dir/src/catalog.cpp.o: CMakeFiles/kyrsah.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ubuntu/kyrsah/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/kyrsah.dir/src/catalog.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/kyrsah.dir/src/catalog.cpp.o -MF CMakeFiles/kyrsah.dir/src/catalog.cpp.o.d -o CMakeFiles/kyrsah.dir/src/catalog.cpp.o -c /home/ubuntu/kyrsah/src/catalog.cpp
-
-CMakeFiles/kyrsah.dir/src/catalog.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/kyrsah.dir/src/catalog.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ubuntu/kyrsah/src/catalog.cpp > CMakeFiles/kyrsah.dir/src/catalog.cpp.i
-
-CMakeFiles/kyrsah.dir/src/catalog.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/kyrsah.dir/src/catalog.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ubuntu/kyrsah/src/catalog.cpp -o CMakeFiles/kyrsah.dir/src/catalog.cpp.s
-
 CMakeFiles/kyrsah.dir/src/main.cpp.o: CMakeFiles/kyrsah.dir/flags.make
 CMakeFiles/kyrsah.dir/src/main.cpp.o: /home/ubuntu/kyrsah/src/main.cpp
 CMakeFiles/kyrsah.dir/src/main.cpp.o: CMakeFiles/kyrsah.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ubuntu/kyrsah/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/kyrsah.dir/src/main.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ubuntu/kyrsah/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/kyrsah.dir/src/main.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/kyrsah.dir/src/main.cpp.o -MF CMakeFiles/kyrsah.dir/src/main.cpp.o.d -o CMakeFiles/kyrsah.dir/src/main.cpp.o -c /home/ubuntu/kyrsah/src/main.cpp
 
 CMakeFiles/kyrsah.dir/src/main.cpp.i: cmake_force
@@ -121,7 +106,7 @@ CMakeFiles/kyrsah.dir/src/main.cpp.s: cmake_force
 CMakeFiles/kyrsah.dir/src/mainwindow.cpp.o: CMakeFiles/kyrsah.dir/flags.make
 CMakeFiles/kyrsah.dir/src/mainwindow.cpp.o: /home/ubuntu/kyrsah/src/mainwindow.cpp
 CMakeFiles/kyrsah.dir/src/mainwindow.cpp.o: CMakeFiles/kyrsah.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ubuntu/kyrsah/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/kyrsah.dir/src/mainwindow.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ubuntu/kyrsah/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/kyrsah.dir/src/mainwindow.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/kyrsah.dir/src/mainwindow.cpp.o -MF CMakeFiles/kyrsah.dir/src/mainwindow.cpp.o.d -o CMakeFiles/kyrsah.dir/src/mainwindow.cpp.o -c /home/ubuntu/kyrsah/src/mainwindow.cpp
 
 CMakeFiles/kyrsah.dir/src/mainwindow.cpp.i: cmake_force
@@ -132,44 +117,27 @@ CMakeFiles/kyrsah.dir/src/mainwindow.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/kyrsah.dir/src/mainwindow.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ubuntu/kyrsah/src/mainwindow.cpp -o CMakeFiles/kyrsah.dir/src/mainwindow.cpp.s
 
-CMakeFiles/kyrsah.dir/src/vinyl.cpp.o: CMakeFiles/kyrsah.dir/flags.make
-CMakeFiles/kyrsah.dir/src/vinyl.cpp.o: /home/ubuntu/kyrsah/src/vinyl.cpp
-CMakeFiles/kyrsah.dir/src/vinyl.cpp.o: CMakeFiles/kyrsah.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ubuntu/kyrsah/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/kyrsah.dir/src/vinyl.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/kyrsah.dir/src/vinyl.cpp.o -MF CMakeFiles/kyrsah.dir/src/vinyl.cpp.o.d -o CMakeFiles/kyrsah.dir/src/vinyl.cpp.o -c /home/ubuntu/kyrsah/src/vinyl.cpp
-
-CMakeFiles/kyrsah.dir/src/vinyl.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/kyrsah.dir/src/vinyl.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ubuntu/kyrsah/src/vinyl.cpp > CMakeFiles/kyrsah.dir/src/vinyl.cpp.i
-
-CMakeFiles/kyrsah.dir/src/vinyl.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/kyrsah.dir/src/vinyl.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ubuntu/kyrsah/src/vinyl.cpp -o CMakeFiles/kyrsah.dir/src/vinyl.cpp.s
-
 # Object files for target kyrsah
 kyrsah_OBJECTS = \
 "CMakeFiles/kyrsah.dir/kyrsah_autogen/mocs_compilation.cpp.o" \
-"CMakeFiles/kyrsah.dir/src/catalog.cpp.o" \
 "CMakeFiles/kyrsah.dir/src/main.cpp.o" \
-"CMakeFiles/kyrsah.dir/src/mainwindow.cpp.o" \
-"CMakeFiles/kyrsah.dir/src/vinyl.cpp.o"
+"CMakeFiles/kyrsah.dir/src/mainwindow.cpp.o"
 
 # External object files for target kyrsah
 kyrsah_EXTERNAL_OBJECTS =
 
 kyrsah: CMakeFiles/kyrsah.dir/kyrsah_autogen/mocs_compilation.cpp.o
-kyrsah: CMakeFiles/kyrsah.dir/src/catalog.cpp.o
 kyrsah: CMakeFiles/kyrsah.dir/src/main.cpp.o
 kyrsah: CMakeFiles/kyrsah.dir/src/mainwindow.cpp.o
-kyrsah: CMakeFiles/kyrsah.dir/src/vinyl.cpp.o
 kyrsah: CMakeFiles/kyrsah.dir/build.make
+kyrsah: libvinyl_lib.a
 kyrsah: /usr/lib/x86_64-linux-gnu/libQt6Widgets.so.6.4.2
 kyrsah: /usr/lib/x86_64-linux-gnu/libQt6Gui.so.6.4.2
 kyrsah: /usr/lib/x86_64-linux-gnu/libGLX.so
 kyrsah: /usr/lib/x86_64-linux-gnu/libOpenGL.so
 kyrsah: /usr/lib/x86_64-linux-gnu/libQt6Core.so.6.4.2
 kyrsah: CMakeFiles/kyrsah.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/ubuntu/kyrsah/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Linking CXX executable kyrsah"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/ubuntu/kyrsah/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Linking CXX executable kyrsah"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/kyrsah.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

@@ -63,33 +63,84 @@ CMAKE_BINARY_DIR = /home/ubuntu/kyrsah/build
 # Directory level rules for the build root directory
 
 # The main recursive "all" target.
+all: CMakeFiles/vinyl_lib.dir/all
 all: CMakeFiles/kyrsah.dir/all
+all: tests/all
 .PHONY : all
 
 # The main recursive "preinstall" target.
-preinstall:
+preinstall: tests/preinstall
 .PHONY : preinstall
 
 # The main recursive "clean" target.
+clean: CMakeFiles/vinyl_lib.dir/clean
 clean: CMakeFiles/kyrsah.dir/clean
+clean: CMakeFiles/vinyl_lib_autogen_timestamp_deps.dir/clean
+clean: CMakeFiles/vinyl_lib_autogen.dir/clean
 clean: CMakeFiles/kyrsah_autogen_timestamp_deps.dir/clean
 clean: CMakeFiles/kyrsah_autogen.dir/clean
+clean: tests/clean
 .PHONY : clean
+
+#=============================================================================
+# Directory level rules for directory tests
+
+# Recursive "all" directory target.
+tests/all: tests/CMakeFiles/vinyl_test.dir/all
+.PHONY : tests/all
+
+# Recursive "preinstall" directory target.
+tests/preinstall:
+.PHONY : tests/preinstall
+
+# Recursive "clean" directory target.
+tests/clean: tests/CMakeFiles/vinyl_test.dir/clean
+tests/clean: tests/CMakeFiles/vinyl_test_autogen_timestamp_deps.dir/clean
+tests/clean: tests/CMakeFiles/vinyl_test_autogen.dir/clean
+.PHONY : tests/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/vinyl_lib.dir
+
+# All Build rule for target.
+CMakeFiles/vinyl_lib.dir/all: CMakeFiles/vinyl_lib_autogen_timestamp_deps.dir/all
+CMakeFiles/vinyl_lib.dir/all: CMakeFiles/vinyl_lib_autogen.dir/all
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/vinyl_lib.dir/build.make CMakeFiles/vinyl_lib.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/vinyl_lib.dir/build.make CMakeFiles/vinyl_lib.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/ubuntu/kyrsah/build/CMakeFiles --progress-num=7,8,9,10,11 "Built target vinyl_lib"
+.PHONY : CMakeFiles/vinyl_lib.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/vinyl_lib.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/kyrsah/build/CMakeFiles 6
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/vinyl_lib.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/kyrsah/build/CMakeFiles 0
+.PHONY : CMakeFiles/vinyl_lib.dir/rule
+
+# Convenience name for target.
+vinyl_lib: CMakeFiles/vinyl_lib.dir/rule
+.PHONY : vinyl_lib
+
+# clean rule for target.
+CMakeFiles/vinyl_lib.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/vinyl_lib.dir/build.make CMakeFiles/vinyl_lib.dir/clean
+.PHONY : CMakeFiles/vinyl_lib.dir/clean
 
 #=============================================================================
 # Target rules for target CMakeFiles/kyrsah.dir
 
 # All Build rule for target.
+CMakeFiles/kyrsah.dir/all: CMakeFiles/vinyl_lib.dir/all
 CMakeFiles/kyrsah.dir/all: CMakeFiles/kyrsah_autogen_timestamp_deps.dir/all
 CMakeFiles/kyrsah.dir/all: CMakeFiles/kyrsah_autogen.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/kyrsah.dir/build.make CMakeFiles/kyrsah.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/kyrsah.dir/build.make CMakeFiles/kyrsah.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/ubuntu/kyrsah/build/CMakeFiles --progress-num=1,2,3,4,5,6,7 "Built target kyrsah"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/ubuntu/kyrsah/build/CMakeFiles --progress-num=1,2,3,4,5 "Built target kyrsah"
 .PHONY : CMakeFiles/kyrsah.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/kyrsah.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/kyrsah/build/CMakeFiles 8
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/kyrsah/build/CMakeFiles 12
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/kyrsah.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/kyrsah/build/CMakeFiles 0
 .PHONY : CMakeFiles/kyrsah.dir/rule
@@ -104,10 +155,62 @@ CMakeFiles/kyrsah.dir/clean:
 .PHONY : CMakeFiles/kyrsah.dir/clean
 
 #=============================================================================
+# Target rules for target CMakeFiles/vinyl_lib_autogen_timestamp_deps.dir
+
+# All Build rule for target.
+CMakeFiles/vinyl_lib_autogen_timestamp_deps.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/vinyl_lib_autogen_timestamp_deps.dir/build.make CMakeFiles/vinyl_lib_autogen_timestamp_deps.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/vinyl_lib_autogen_timestamp_deps.dir/build.make CMakeFiles/vinyl_lib_autogen_timestamp_deps.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/ubuntu/kyrsah/build/CMakeFiles --progress-num= "Built target vinyl_lib_autogen_timestamp_deps"
+.PHONY : CMakeFiles/vinyl_lib_autogen_timestamp_deps.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/vinyl_lib_autogen_timestamp_deps.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/kyrsah/build/CMakeFiles 0
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/vinyl_lib_autogen_timestamp_deps.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/kyrsah/build/CMakeFiles 0
+.PHONY : CMakeFiles/vinyl_lib_autogen_timestamp_deps.dir/rule
+
+# Convenience name for target.
+vinyl_lib_autogen_timestamp_deps: CMakeFiles/vinyl_lib_autogen_timestamp_deps.dir/rule
+.PHONY : vinyl_lib_autogen_timestamp_deps
+
+# clean rule for target.
+CMakeFiles/vinyl_lib_autogen_timestamp_deps.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/vinyl_lib_autogen_timestamp_deps.dir/build.make CMakeFiles/vinyl_lib_autogen_timestamp_deps.dir/clean
+.PHONY : CMakeFiles/vinyl_lib_autogen_timestamp_deps.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/vinyl_lib_autogen.dir
+
+# All Build rule for target.
+CMakeFiles/vinyl_lib_autogen.dir/all: CMakeFiles/vinyl_lib_autogen_timestamp_deps.dir/all
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/vinyl_lib_autogen.dir/build.make CMakeFiles/vinyl_lib_autogen.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/vinyl_lib_autogen.dir/build.make CMakeFiles/vinyl_lib_autogen.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/ubuntu/kyrsah/build/CMakeFiles --progress-num=12 "Built target vinyl_lib_autogen"
+.PHONY : CMakeFiles/vinyl_lib_autogen.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/vinyl_lib_autogen.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/kyrsah/build/CMakeFiles 1
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/vinyl_lib_autogen.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/kyrsah/build/CMakeFiles 0
+.PHONY : CMakeFiles/vinyl_lib_autogen.dir/rule
+
+# Convenience name for target.
+vinyl_lib_autogen: CMakeFiles/vinyl_lib_autogen.dir/rule
+.PHONY : vinyl_lib_autogen
+
+# clean rule for target.
+CMakeFiles/vinyl_lib_autogen.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/vinyl_lib_autogen.dir/build.make CMakeFiles/vinyl_lib_autogen.dir/clean
+.PHONY : CMakeFiles/vinyl_lib_autogen.dir/clean
+
+#=============================================================================
 # Target rules for target CMakeFiles/kyrsah_autogen_timestamp_deps.dir
 
 # All Build rule for target.
-CMakeFiles/kyrsah_autogen_timestamp_deps.dir/all:
+CMakeFiles/kyrsah_autogen_timestamp_deps.dir/all: CMakeFiles/vinyl_lib.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/kyrsah_autogen_timestamp_deps.dir/build.make CMakeFiles/kyrsah_autogen_timestamp_deps.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/kyrsah_autogen_timestamp_deps.dir/build.make CMakeFiles/kyrsah_autogen_timestamp_deps.dir/build
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/ubuntu/kyrsah/build/CMakeFiles --progress-num= "Built target kyrsah_autogen_timestamp_deps"
@@ -115,7 +218,7 @@ CMakeFiles/kyrsah_autogen_timestamp_deps.dir/all:
 
 # Build rule for subdir invocation for target.
 CMakeFiles/kyrsah_autogen_timestamp_deps.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/kyrsah/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/kyrsah/build/CMakeFiles 6
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/kyrsah_autogen_timestamp_deps.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/kyrsah/build/CMakeFiles 0
 .PHONY : CMakeFiles/kyrsah_autogen_timestamp_deps.dir/rule
@@ -136,12 +239,12 @@ CMakeFiles/kyrsah_autogen_timestamp_deps.dir/clean:
 CMakeFiles/kyrsah_autogen.dir/all: CMakeFiles/kyrsah_autogen_timestamp_deps.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/kyrsah_autogen.dir/build.make CMakeFiles/kyrsah_autogen.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/kyrsah_autogen.dir/build.make CMakeFiles/kyrsah_autogen.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/ubuntu/kyrsah/build/CMakeFiles --progress-num=8 "Built target kyrsah_autogen"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/ubuntu/kyrsah/build/CMakeFiles --progress-num=6 "Built target kyrsah_autogen"
 .PHONY : CMakeFiles/kyrsah_autogen.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/kyrsah_autogen.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/kyrsah/build/CMakeFiles 1
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/kyrsah/build/CMakeFiles 7
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/kyrsah_autogen.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/kyrsah/build/CMakeFiles 0
 .PHONY : CMakeFiles/kyrsah_autogen.dir/rule
@@ -154,6 +257,86 @@ kyrsah_autogen: CMakeFiles/kyrsah_autogen.dir/rule
 CMakeFiles/kyrsah_autogen.dir/clean:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/kyrsah_autogen.dir/build.make CMakeFiles/kyrsah_autogen.dir/clean
 .PHONY : CMakeFiles/kyrsah_autogen.dir/clean
+
+#=============================================================================
+# Target rules for target tests/CMakeFiles/vinyl_test.dir
+
+# All Build rule for target.
+tests/CMakeFiles/vinyl_test.dir/all: CMakeFiles/vinyl_lib.dir/all
+tests/CMakeFiles/vinyl_test.dir/all: tests/CMakeFiles/vinyl_test_autogen_timestamp_deps.dir/all
+tests/CMakeFiles/vinyl_test.dir/all: tests/CMakeFiles/vinyl_test_autogen.dir/all
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/vinyl_test.dir/build.make tests/CMakeFiles/vinyl_test.dir/depend
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/vinyl_test.dir/build.make tests/CMakeFiles/vinyl_test.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/ubuntu/kyrsah/build/CMakeFiles --progress-num=13,14,15,16,17 "Built target vinyl_test"
+.PHONY : tests/CMakeFiles/vinyl_test.dir/all
+
+# Build rule for subdir invocation for target.
+tests/CMakeFiles/vinyl_test.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/kyrsah/build/CMakeFiles 12
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/vinyl_test.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/kyrsah/build/CMakeFiles 0
+.PHONY : tests/CMakeFiles/vinyl_test.dir/rule
+
+# Convenience name for target.
+vinyl_test: tests/CMakeFiles/vinyl_test.dir/rule
+.PHONY : vinyl_test
+
+# clean rule for target.
+tests/CMakeFiles/vinyl_test.dir/clean:
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/vinyl_test.dir/build.make tests/CMakeFiles/vinyl_test.dir/clean
+.PHONY : tests/CMakeFiles/vinyl_test.dir/clean
+
+#=============================================================================
+# Target rules for target tests/CMakeFiles/vinyl_test_autogen_timestamp_deps.dir
+
+# All Build rule for target.
+tests/CMakeFiles/vinyl_test_autogen_timestamp_deps.dir/all: CMakeFiles/vinyl_lib.dir/all
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/vinyl_test_autogen_timestamp_deps.dir/build.make tests/CMakeFiles/vinyl_test_autogen_timestamp_deps.dir/depend
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/vinyl_test_autogen_timestamp_deps.dir/build.make tests/CMakeFiles/vinyl_test_autogen_timestamp_deps.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/ubuntu/kyrsah/build/CMakeFiles --progress-num= "Built target vinyl_test_autogen_timestamp_deps"
+.PHONY : tests/CMakeFiles/vinyl_test_autogen_timestamp_deps.dir/all
+
+# Build rule for subdir invocation for target.
+tests/CMakeFiles/vinyl_test_autogen_timestamp_deps.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/kyrsah/build/CMakeFiles 6
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/vinyl_test_autogen_timestamp_deps.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/kyrsah/build/CMakeFiles 0
+.PHONY : tests/CMakeFiles/vinyl_test_autogen_timestamp_deps.dir/rule
+
+# Convenience name for target.
+vinyl_test_autogen_timestamp_deps: tests/CMakeFiles/vinyl_test_autogen_timestamp_deps.dir/rule
+.PHONY : vinyl_test_autogen_timestamp_deps
+
+# clean rule for target.
+tests/CMakeFiles/vinyl_test_autogen_timestamp_deps.dir/clean:
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/vinyl_test_autogen_timestamp_deps.dir/build.make tests/CMakeFiles/vinyl_test_autogen_timestamp_deps.dir/clean
+.PHONY : tests/CMakeFiles/vinyl_test_autogen_timestamp_deps.dir/clean
+
+#=============================================================================
+# Target rules for target tests/CMakeFiles/vinyl_test_autogen.dir
+
+# All Build rule for target.
+tests/CMakeFiles/vinyl_test_autogen.dir/all: tests/CMakeFiles/vinyl_test_autogen_timestamp_deps.dir/all
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/vinyl_test_autogen.dir/build.make tests/CMakeFiles/vinyl_test_autogen.dir/depend
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/vinyl_test_autogen.dir/build.make tests/CMakeFiles/vinyl_test_autogen.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/ubuntu/kyrsah/build/CMakeFiles --progress-num=18 "Built target vinyl_test_autogen"
+.PHONY : tests/CMakeFiles/vinyl_test_autogen.dir/all
+
+# Build rule for subdir invocation for target.
+tests/CMakeFiles/vinyl_test_autogen.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/kyrsah/build/CMakeFiles 7
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/vinyl_test_autogen.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/kyrsah/build/CMakeFiles 0
+.PHONY : tests/CMakeFiles/vinyl_test_autogen.dir/rule
+
+# Convenience name for target.
+vinyl_test_autogen: tests/CMakeFiles/vinyl_test_autogen.dir/rule
+.PHONY : vinyl_test_autogen
+
+# clean rule for target.
+tests/CMakeFiles/vinyl_test_autogen.dir/clean:
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/vinyl_test_autogen.dir/build.make tests/CMakeFiles/vinyl_test_autogen.dir/clean
+.PHONY : tests/CMakeFiles/vinyl_test_autogen.dir/clean
 
 #=============================================================================
 # Special targets to cleanup operation of make.

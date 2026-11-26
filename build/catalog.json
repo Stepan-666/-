@@ -1,23 +1,30 @@
 [
     {
-        "album": "Gruppa Krovi",
+        "album": "Thriller",
+        "artist": "Michaele Jackson",
+        "condition": "Хорошее",
+        "genre": "pop",
+        "year": 1982
+    },
+    {
+        "album": "21",
+        "artist": "Adele",
+        "condition": "Хорошее",
+        "genre": "pop",
+        "year": 2011
+    },
+    {
+        "album": "Abbey Road",
+        "artist": "The Beatles",
+        "condition": "Отличное",
+        "genre": "rock",
+        "year": 1969
+    },
+    {
+        "album": "Blood Type",
         "artist": "Kino",
         "condition": "Отличное",
-        "genre": "Post-punk",
+        "genre": "post punk",
         "year": 1988
-    },
-    {
-        "album": "Vyhoda Net",
-        "artist": "Splin",
-        "condition": "Хорошее",
-        "genre": "Alternative Rock",
-        "year": 1994
-    },
-    {
-        "album": "Morskayo",
-        "artist": "Mumiy Troll",
-        "condition": "Удовлетворительное",
-        "genre": "Pop-Rock",
-        "year": 1996
     }
 ]

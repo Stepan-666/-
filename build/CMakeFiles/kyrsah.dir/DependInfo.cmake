@@ -10,10 +10,8 @@ set(CMAKE_DEPENDS_LANGUAGES
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "" "kyrsah_autogen/timestamp" "custom" "kyrsah_autogen/deps"
   "/home/ubuntu/kyrsah/build/kyrsah_autogen/mocs_compilation.cpp" "CMakeFiles/kyrsah.dir/kyrsah_autogen/mocs_compilation.cpp.o" "gcc" "CMakeFiles/kyrsah.dir/kyrsah_autogen/mocs_compilation.cpp.o.d"
-  "/home/ubuntu/kyrsah/src/catalog.cpp" "CMakeFiles/kyrsah.dir/src/catalog.cpp.o" "gcc" "CMakeFiles/kyrsah.dir/src/catalog.cpp.o.d"
   "/home/ubuntu/kyrsah/src/main.cpp" "CMakeFiles/kyrsah.dir/src/main.cpp.o" "gcc" "CMakeFiles/kyrsah.dir/src/main.cpp.o.d"
   "/home/ubuntu/kyrsah/src/mainwindow.cpp" "CMakeFiles/kyrsah.dir/src/mainwindow.cpp.o" "gcc" "CMakeFiles/kyrsah.dir/src/mainwindow.cpp.o.d"
-  "/home/ubuntu/kyrsah/src/vinyl.cpp" "CMakeFiles/kyrsah.dir/src/vinyl.cpp.o" "gcc" "CMakeFiles/kyrsah.dir/src/vinyl.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

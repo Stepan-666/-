@@ -3,12 +3,10 @@ kyrsah_autogen/timestamp: \
 	/home/ubuntu/kyrsah/build/CMakeFiles/3.28.3/CMakeCXXCompiler.cmake \
 	/home/ubuntu/kyrsah/build/CMakeFiles/3.28.3/CMakeSystem.cmake \
 	/home/ubuntu/kyrsah/build/kyrsah_autogen/moc_predefs.h \
-	/home/ubuntu/kyrsah/src/catalog.cpp \
 	/home/ubuntu/kyrsah/src/catalog.hpp \
 	/home/ubuntu/kyrsah/src/main.cpp \
 	/home/ubuntu/kyrsah/src/mainwindow.cpp \
 	/home/ubuntu/kyrsah/src/mainwindow.hpp \
-	/home/ubuntu/kyrsah/src/vinyl.cpp \
 	/home/ubuntu/kyrsah/src/vinyl.hpp \
 	/usr/include/alloca.h \
 	/usr/include/asm-generic/errno-base.h \
