@@ -35,3 +35,6 @@ VinylCatalog — приложение для ведения личной кол�
 
 Проект собирается с помощью CMake. 
 Для работы программы необходим Qt6 с модулем Widgets.
+Запускаем сервер: ./build/server/kyrsah_server
+Запускаем клиента: ./build/client/kyrsah
+Запуск тестов: ./build/tests/vinyl_test_src/vinyl_test
