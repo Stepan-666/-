@@ -65,6 +65,16 @@ CMAKE_BINARY_DIR = /home/ubuntu/kyrsah/build
 #=============================================================================
 # Targets provided globally by CMake.
 
+# Special rule for the target test
+test:
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Running tests..."
+	/usr/bin/ctest --force-new-ctest-process $(ARGS)
+.PHONY : test
+
+# Special rule for the target test
+test/fast: test
+.PHONY : test/fast
+
 # Special rule for the target edit_cache
 edit_cache:
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Running CMake cache editor..."
@@ -116,120 +126,6 @@ depend:
 	cd /home/ubuntu/kyrsah/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
 .PHONY : depend
 
-# Convenience name for target.
-tests/CMakeFiles/vinyl_test.dir/rule:
-	cd /home/ubuntu/kyrsah/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/vinyl_test.dir/rule
-.PHONY : tests/CMakeFiles/vinyl_test.dir/rule
-
-# Convenience name for target.
-vinyl_test: tests/CMakeFiles/vinyl_test.dir/rule
-.PHONY : vinyl_test
-
-# fast build rule for target.
-vinyl_test/fast:
-	cd /home/ubuntu/kyrsah/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/vinyl_test.dir/build.make tests/CMakeFiles/vinyl_test.dir/build
-.PHONY : vinyl_test/fast
-
-# Convenience name for target.
-tests/CMakeFiles/vinyl_test_autogen_timestamp_deps.dir/rule:
-	cd /home/ubuntu/kyrsah/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/vinyl_test_autogen_timestamp_deps.dir/rule
-.PHONY : tests/CMakeFiles/vinyl_test_autogen_timestamp_deps.dir/rule
-
-# Convenience name for target.
-vinyl_test_autogen_timestamp_deps: tests/CMakeFiles/vinyl_test_autogen_timestamp_deps.dir/rule
-.PHONY : vinyl_test_autogen_timestamp_deps
-
-# fast build rule for target.
-vinyl_test_autogen_timestamp_deps/fast:
-	cd /home/ubuntu/kyrsah/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/vinyl_test_autogen_timestamp_deps.dir/build.make tests/CMakeFiles/vinyl_test_autogen_timestamp_deps.dir/build
-.PHONY : vinyl_test_autogen_timestamp_deps/fast
-
-# Convenience name for target.
-tests/CMakeFiles/vinyl_test_autogen.dir/rule:
-	cd /home/ubuntu/kyrsah/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/vinyl_test_autogen.dir/rule
-.PHONY : tests/CMakeFiles/vinyl_test_autogen.dir/rule
-
-# Convenience name for target.
-vinyl_test_autogen: tests/CMakeFiles/vinyl_test_autogen.dir/rule
-.PHONY : vinyl_test_autogen
-
-# fast build rule for target.
-vinyl_test_autogen/fast:
-	cd /home/ubuntu/kyrsah/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/vinyl_test_autogen.dir/build.make tests/CMakeFiles/vinyl_test_autogen.dir/build
-.PHONY : vinyl_test_autogen/fast
-
-vinyl_test_autogen/mocs_compilation.o: vinyl_test_autogen/mocs_compilation.cpp.o
-.PHONY : vinyl_test_autogen/mocs_compilation.o
-
-# target to build an object file
-vinyl_test_autogen/mocs_compilation.cpp.o:
-	cd /home/ubuntu/kyrsah/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/vinyl_test.dir/build.make tests/CMakeFiles/vinyl_test.dir/vinyl_test_autogen/mocs_compilation.cpp.o
-.PHONY : vinyl_test_autogen/mocs_compilation.cpp.o
-
-vinyl_test_autogen/mocs_compilation.i: vinyl_test_autogen/mocs_compilation.cpp.i
-.PHONY : vinyl_test_autogen/mocs_compilation.i
-
-# target to preprocess a source file
-vinyl_test_autogen/mocs_compilation.cpp.i:
-	cd /home/ubuntu/kyrsah/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/vinyl_test.dir/build.make tests/CMakeFiles/vinyl_test.dir/vinyl_test_autogen/mocs_compilation.cpp.i
-.PHONY : vinyl_test_autogen/mocs_compilation.cpp.i
-
-vinyl_test_autogen/mocs_compilation.s: vinyl_test_autogen/mocs_compilation.cpp.s
-.PHONY : vinyl_test_autogen/mocs_compilation.s
-
-# target to generate assembly for a file
-vinyl_test_autogen/mocs_compilation.cpp.s:
-	cd /home/ubuntu/kyrsah/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/vinyl_test.dir/build.make tests/CMakeFiles/vinyl_test.dir/vinyl_test_autogen/mocs_compilation.cpp.s
-.PHONY : vinyl_test_autogen/mocs_compilation.cpp.s
-
-vinyl_tests_src/main.o: vinyl_tests_src/main.cpp.o
-.PHONY : vinyl_tests_src/main.o
-
-# target to build an object file
-vinyl_tests_src/main.cpp.o:
-	cd /home/ubuntu/kyrsah/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/vinyl_test.dir/build.make tests/CMakeFiles/vinyl_test.dir/vinyl_tests_src/main.cpp.o
-.PHONY : vinyl_tests_src/main.cpp.o
-
-vinyl_tests_src/main.i: vinyl_tests_src/main.cpp.i
-.PHONY : vinyl_tests_src/main.i
-
-# target to preprocess a source file
-vinyl_tests_src/main.cpp.i:
-	cd /home/ubuntu/kyrsah/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/vinyl_test.dir/build.make tests/CMakeFiles/vinyl_test.dir/vinyl_tests_src/main.cpp.i
-.PHONY : vinyl_tests_src/main.cpp.i
-
-vinyl_tests_src/main.s: vinyl_tests_src/main.cpp.s
-.PHONY : vinyl_tests_src/main.s
-
-# target to generate assembly for a file
-vinyl_tests_src/main.cpp.s:
-	cd /home/ubuntu/kyrsah/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/vinyl_test.dir/build.make tests/CMakeFiles/vinyl_test.dir/vinyl_tests_src/main.cpp.s
-.PHONY : vinyl_tests_src/main.cpp.s
-
-vinyl_tests_src/vinyl_tests.o: vinyl_tests_src/vinyl_tests.cpp.o
-.PHONY : vinyl_tests_src/vinyl_tests.o
-
-# target to build an object file
-vinyl_tests_src/vinyl_tests.cpp.o:
-	cd /home/ubuntu/kyrsah/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/vinyl_test.dir/build.make tests/CMakeFiles/vinyl_test.dir/vinyl_tests_src/vinyl_tests.cpp.o
-.PHONY : vinyl_tests_src/vinyl_tests.cpp.o
-
-vinyl_tests_src/vinyl_tests.i: vinyl_tests_src/vinyl_tests.cpp.i
-.PHONY : vinyl_tests_src/vinyl_tests.i
-
-# target to preprocess a source file
-vinyl_tests_src/vinyl_tests.cpp.i:
-	cd /home/ubuntu/kyrsah/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/vinyl_test.dir/build.make tests/CMakeFiles/vinyl_test.dir/vinyl_tests_src/vinyl_tests.cpp.i
-.PHONY : vinyl_tests_src/vinyl_tests.cpp.i
-
-vinyl_tests_src/vinyl_tests.s: vinyl_tests_src/vinyl_tests.cpp.s
-.PHONY : vinyl_tests_src/vinyl_tests.s
-
-# target to generate assembly for a file
-vinyl_tests_src/vinyl_tests.cpp.s:
-	cd /home/ubuntu/kyrsah/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/vinyl_test.dir/build.make tests/CMakeFiles/vinyl_test.dir/vinyl_tests_src/vinyl_tests.cpp.s
-.PHONY : vinyl_tests_src/vinyl_tests.cpp.s
-
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -238,18 +134,7 @@ help:
 	@echo "... depend"
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
-	@echo "... vinyl_test_autogen"
-	@echo "... vinyl_test_autogen_timestamp_deps"
-	@echo "... vinyl_test"
-	@echo "... vinyl_test_autogen/mocs_compilation.o"
-	@echo "... vinyl_test_autogen/mocs_compilation.i"
-	@echo "... vinyl_test_autogen/mocs_compilation.s"
-	@echo "... vinyl_tests_src/main.o"
-	@echo "... vinyl_tests_src/main.i"
-	@echo "... vinyl_tests_src/main.s"
-	@echo "... vinyl_tests_src/vinyl_tests.o"
-	@echo "... vinyl_tests_src/vinyl_tests.i"
-	@echo "... vinyl_tests_src/vinyl_tests.s"
+	@echo "... test"
 .PHONY : help
 
 

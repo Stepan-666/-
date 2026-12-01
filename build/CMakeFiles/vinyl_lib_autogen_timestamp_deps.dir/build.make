@@ -66,8 +66,8 @@ include CMakeFiles/vinyl_lib_autogen_timestamp_deps.dir/compiler_depend.make
 # Include the progress variables for this target.
 include CMakeFiles/vinyl_lib_autogen_timestamp_deps.dir/progress.make
 
-CMakeFiles/vinyl_lib_autogen_timestamp_deps: /usr/lib/qt6/libexec/moc
 CMakeFiles/vinyl_lib_autogen_timestamp_deps: /usr/lib/x86_64-linux-gnu/libQt6Core.so.6.4.2
+CMakeFiles/vinyl_lib_autogen_timestamp_deps: /usr/lib/qt6/libexec/moc
 
 vinyl_lib_autogen_timestamp_deps: CMakeFiles/vinyl_lib_autogen_timestamp_deps
 vinyl_lib_autogen_timestamp_deps: CMakeFiles/vinyl_lib_autogen_timestamp_deps.dir/build.make

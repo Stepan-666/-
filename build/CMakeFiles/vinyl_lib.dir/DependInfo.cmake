@@ -9,8 +9,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "" "vinyl_lib_autogen/timestamp" "custom" "vinyl_lib_autogen/deps"
-  "/home/ubuntu/kyrsah/src/catalog.cpp" "CMakeFiles/vinyl_lib.dir/src/catalog.cpp.o" "gcc" "CMakeFiles/vinyl_lib.dir/src/catalog.cpp.o.d"
-  "/home/ubuntu/kyrsah/src/vinyl.cpp" "CMakeFiles/vinyl_lib.dir/src/vinyl.cpp.o" "gcc" "CMakeFiles/vinyl_lib.dir/src/vinyl.cpp.o.d"
+  "/home/ubuntu/kyrsah/server/src/vinyl.cpp" "CMakeFiles/vinyl_lib.dir/server/src/vinyl.cpp.o" "gcc" "CMakeFiles/vinyl_lib.dir/server/src/vinyl.cpp.o.d"
   "/home/ubuntu/kyrsah/build/vinyl_lib_autogen/mocs_compilation.cpp" "CMakeFiles/vinyl_lib.dir/vinyl_lib_autogen/mocs_compilation.cpp.o" "gcc" "CMakeFiles/vinyl_lib.dir/vinyl_lib_autogen/mocs_compilation.cpp.o.d"
   )
 

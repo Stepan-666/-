@@ -89,49 +89,33 @@ CMakeFiles/vinyl_lib.dir/vinyl_lib_autogen/mocs_compilation.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/vinyl_lib.dir/vinyl_lib_autogen/mocs_compilation.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ubuntu/kyrsah/build/vinyl_lib_autogen/mocs_compilation.cpp -o CMakeFiles/vinyl_lib.dir/vinyl_lib_autogen/mocs_compilation.cpp.s
 
-CMakeFiles/vinyl_lib.dir/src/vinyl.cpp.o: CMakeFiles/vinyl_lib.dir/flags.make
-CMakeFiles/vinyl_lib.dir/src/vinyl.cpp.o: /home/ubuntu/kyrsah/src/vinyl.cpp
-CMakeFiles/vinyl_lib.dir/src/vinyl.cpp.o: CMakeFiles/vinyl_lib.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ubuntu/kyrsah/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/vinyl_lib.dir/src/vinyl.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/vinyl_lib.dir/src/vinyl.cpp.o -MF CMakeFiles/vinyl_lib.dir/src/vinyl.cpp.o.d -o CMakeFiles/vinyl_lib.dir/src/vinyl.cpp.o -c /home/ubuntu/kyrsah/src/vinyl.cpp
+CMakeFiles/vinyl_lib.dir/server/src/vinyl.cpp.o: CMakeFiles/vinyl_lib.dir/flags.make
+CMakeFiles/vinyl_lib.dir/server/src/vinyl.cpp.o: /home/ubuntu/kyrsah/server/src/vinyl.cpp
+CMakeFiles/vinyl_lib.dir/server/src/vinyl.cpp.o: CMakeFiles/vinyl_lib.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ubuntu/kyrsah/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/vinyl_lib.dir/server/src/vinyl.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/vinyl_lib.dir/server/src/vinyl.cpp.o -MF CMakeFiles/vinyl_lib.dir/server/src/vinyl.cpp.o.d -o CMakeFiles/vinyl_lib.dir/server/src/vinyl.cpp.o -c /home/ubuntu/kyrsah/server/src/vinyl.cpp
 
-CMakeFiles/vinyl_lib.dir/src/vinyl.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/vinyl_lib.dir/src/vinyl.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ubuntu/kyrsah/src/vinyl.cpp > CMakeFiles/vinyl_lib.dir/src/vinyl.cpp.i
+CMakeFiles/vinyl_lib.dir/server/src/vinyl.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/vinyl_lib.dir/server/src/vinyl.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ubuntu/kyrsah/server/src/vinyl.cpp > CMakeFiles/vinyl_lib.dir/server/src/vinyl.cpp.i
 
-CMakeFiles/vinyl_lib.dir/src/vinyl.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/vinyl_lib.dir/src/vinyl.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ubuntu/kyrsah/src/vinyl.cpp -o CMakeFiles/vinyl_lib.dir/src/vinyl.cpp.s
-
-CMakeFiles/vinyl_lib.dir/src/catalog.cpp.o: CMakeFiles/vinyl_lib.dir/flags.make
-CMakeFiles/vinyl_lib.dir/src/catalog.cpp.o: /home/ubuntu/kyrsah/src/catalog.cpp
-CMakeFiles/vinyl_lib.dir/src/catalog.cpp.o: CMakeFiles/vinyl_lib.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ubuntu/kyrsah/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/vinyl_lib.dir/src/catalog.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/vinyl_lib.dir/src/catalog.cpp.o -MF CMakeFiles/vinyl_lib.dir/src/catalog.cpp.o.d -o CMakeFiles/vinyl_lib.dir/src/catalog.cpp.o -c /home/ubuntu/kyrsah/src/catalog.cpp
-
-CMakeFiles/vinyl_lib.dir/src/catalog.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/vinyl_lib.dir/src/catalog.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ubuntu/kyrsah/src/catalog.cpp > CMakeFiles/vinyl_lib.dir/src/catalog.cpp.i
-
-CMakeFiles/vinyl_lib.dir/src/catalog.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/vinyl_lib.dir/src/catalog.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ubuntu/kyrsah/src/catalog.cpp -o CMakeFiles/vinyl_lib.dir/src/catalog.cpp.s
+CMakeFiles/vinyl_lib.dir/server/src/vinyl.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/vinyl_lib.dir/server/src/vinyl.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ubuntu/kyrsah/server/src/vinyl.cpp -o CMakeFiles/vinyl_lib.dir/server/src/vinyl.cpp.s
 
 # Object files for target vinyl_lib
 vinyl_lib_OBJECTS = \
 "CMakeFiles/vinyl_lib.dir/vinyl_lib_autogen/mocs_compilation.cpp.o" \
-"CMakeFiles/vinyl_lib.dir/src/vinyl.cpp.o" \
-"CMakeFiles/vinyl_lib.dir/src/catalog.cpp.o"
+"CMakeFiles/vinyl_lib.dir/server/src/vinyl.cpp.o"
 
 # External object files for target vinyl_lib
 vinyl_lib_EXTERNAL_OBJECTS =
 
 libvinyl_lib.a: CMakeFiles/vinyl_lib.dir/vinyl_lib_autogen/mocs_compilation.cpp.o
-libvinyl_lib.a: CMakeFiles/vinyl_lib.dir/src/vinyl.cpp.o
-libvinyl_lib.a: CMakeFiles/vinyl_lib.dir/src/catalog.cpp.o
+libvinyl_lib.a: CMakeFiles/vinyl_lib.dir/server/src/vinyl.cpp.o
 libvinyl_lib.a: CMakeFiles/vinyl_lib.dir/build.make
 libvinyl_lib.a: CMakeFiles/vinyl_lib.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/ubuntu/kyrsah/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Linking CXX static library libvinyl_lib.a"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/ubuntu/kyrsah/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Linking CXX static library libvinyl_lib.a"
 	$(CMAKE_COMMAND) -P CMakeFiles/vinyl_lib.dir/cmake_clean_target.cmake
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/vinyl_lib.dir/link.txt --verbose=$(VERBOSE)
 
