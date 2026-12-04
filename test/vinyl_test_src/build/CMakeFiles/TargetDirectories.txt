@@ -1,0 +1,3 @@
+/home/ubuntu/kyrsah/test/vinyl_test_src/build/CMakeFiles/vinyl_test.dir
+/home/ubuntu/kyrsah/test/vinyl_test_src/build/CMakeFiles/edit_cache.dir
+/home/ubuntu/kyrsah/test/vinyl_test_src/build/CMakeFiles/rebuild_cache.dir

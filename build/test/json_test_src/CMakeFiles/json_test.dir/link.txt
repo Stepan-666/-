@@ -1,0 +1,1 @@
+/usr/bin/c++ --coverage CMakeFiles/json_test.dir/json_test_autogen/mocs_compilation.cpp.o CMakeFiles/json_test.dir/main.cpp.o CMakeFiles/json_test.dir/test_json.cpp.o -o json_test  ../../libvinyl_core.a /usr/lib/x86_64-linux-gnu/libQt6Test.so.6.4.2 /usr/lib/x86_64-linux-gnu/libQt6Core.so.6.4.2 

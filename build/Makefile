@@ -127,43 +127,17 @@ depend:
 .PHONY : depend
 
 #=============================================================================
-# Target rules for targets named vinyl_lib
+# Target rules for targets named vinyl_core
 
 # Build rule for target.
-vinyl_lib: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 vinyl_lib
-.PHONY : vinyl_lib
+vinyl_core: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 vinyl_core
+.PHONY : vinyl_core
 
 # fast build rule for target.
-vinyl_lib/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/vinyl_lib.dir/build.make CMakeFiles/vinyl_lib.dir/build
-.PHONY : vinyl_lib/fast
-
-#=============================================================================
-# Target rules for targets named vinyl_lib_autogen_timestamp_deps
-
-# Build rule for target.
-vinyl_lib_autogen_timestamp_deps: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 vinyl_lib_autogen_timestamp_deps
-.PHONY : vinyl_lib_autogen_timestamp_deps
-
-# fast build rule for target.
-vinyl_lib_autogen_timestamp_deps/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/vinyl_lib_autogen_timestamp_deps.dir/build.make CMakeFiles/vinyl_lib_autogen_timestamp_deps.dir/build
-.PHONY : vinyl_lib_autogen_timestamp_deps/fast
-
-#=============================================================================
-# Target rules for targets named vinyl_lib_autogen
-
-# Build rule for target.
-vinyl_lib_autogen: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 vinyl_lib_autogen
-.PHONY : vinyl_lib_autogen
-
-# fast build rule for target.
-vinyl_lib_autogen/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/vinyl_lib_autogen.dir/build.make CMakeFiles/vinyl_lib_autogen.dir/build
-.PHONY : vinyl_lib_autogen/fast
+vinyl_core/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/vinyl_core.dir/build.make CMakeFiles/vinyl_core.dir/build
+.PHONY : vinyl_core/fast
 
 #=============================================================================
 # Target rules for targets named kyrsah
@@ -175,8 +149,34 @@ kyrsah: cmake_check_build_system
 
 # fast build rule for target.
 kyrsah/fast:
-	$(MAKE) $(MAKESILENT) -f client/CMakeFiles/kyrsah.dir/build.make client/CMakeFiles/kyrsah.dir/build
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/kyrsah.dir/build.make CMakeFiles/kyrsah.dir/build
 .PHONY : kyrsah/fast
+
+#=============================================================================
+# Target rules for targets named vinyl_core_autogen_timestamp_deps
+
+# Build rule for target.
+vinyl_core_autogen_timestamp_deps: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 vinyl_core_autogen_timestamp_deps
+.PHONY : vinyl_core_autogen_timestamp_deps
+
+# fast build rule for target.
+vinyl_core_autogen_timestamp_deps/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/vinyl_core_autogen_timestamp_deps.dir/build.make CMakeFiles/vinyl_core_autogen_timestamp_deps.dir/build
+.PHONY : vinyl_core_autogen_timestamp_deps/fast
+
+#=============================================================================
+# Target rules for targets named vinyl_core_autogen
+
+# Build rule for target.
+vinyl_core_autogen: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 vinyl_core_autogen
+.PHONY : vinyl_core_autogen
+
+# fast build rule for target.
+vinyl_core_autogen/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/vinyl_core_autogen.dir/build.make CMakeFiles/vinyl_core_autogen.dir/build
+.PHONY : vinyl_core_autogen/fast
 
 #=============================================================================
 # Target rules for targets named kyrsah_autogen_timestamp_deps
@@ -188,7 +188,7 @@ kyrsah_autogen_timestamp_deps: cmake_check_build_system
 
 # fast build rule for target.
 kyrsah_autogen_timestamp_deps/fast:
-	$(MAKE) $(MAKESILENT) -f client/CMakeFiles/kyrsah_autogen_timestamp_deps.dir/build.make client/CMakeFiles/kyrsah_autogen_timestamp_deps.dir/build
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/kyrsah_autogen_timestamp_deps.dir/build.make CMakeFiles/kyrsah_autogen_timestamp_deps.dir/build
 .PHONY : kyrsah_autogen_timestamp_deps/fast
 
 #=============================================================================
@@ -201,86 +201,8 @@ kyrsah_autogen: cmake_check_build_system
 
 # fast build rule for target.
 kyrsah_autogen/fast:
-	$(MAKE) $(MAKESILENT) -f client/CMakeFiles/kyrsah_autogen.dir/build.make client/CMakeFiles/kyrsah_autogen.dir/build
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/kyrsah_autogen.dir/build.make CMakeFiles/kyrsah_autogen.dir/build
 .PHONY : kyrsah_autogen/fast
-
-#=============================================================================
-# Target rules for targets named vinyl_server_lib
-
-# Build rule for target.
-vinyl_server_lib: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 vinyl_server_lib
-.PHONY : vinyl_server_lib
-
-# fast build rule for target.
-vinyl_server_lib/fast:
-	$(MAKE) $(MAKESILENT) -f server/CMakeFiles/vinyl_server_lib.dir/build.make server/CMakeFiles/vinyl_server_lib.dir/build
-.PHONY : vinyl_server_lib/fast
-
-#=============================================================================
-# Target rules for targets named kyrsah_server
-
-# Build rule for target.
-kyrsah_server: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 kyrsah_server
-.PHONY : kyrsah_server
-
-# fast build rule for target.
-kyrsah_server/fast:
-	$(MAKE) $(MAKESILENT) -f server/CMakeFiles/kyrsah_server.dir/build.make server/CMakeFiles/kyrsah_server.dir/build
-.PHONY : kyrsah_server/fast
-
-#=============================================================================
-# Target rules for targets named vinyl_server_lib_autogen_timestamp_deps
-
-# Build rule for target.
-vinyl_server_lib_autogen_timestamp_deps: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 vinyl_server_lib_autogen_timestamp_deps
-.PHONY : vinyl_server_lib_autogen_timestamp_deps
-
-# fast build rule for target.
-vinyl_server_lib_autogen_timestamp_deps/fast:
-	$(MAKE) $(MAKESILENT) -f server/CMakeFiles/vinyl_server_lib_autogen_timestamp_deps.dir/build.make server/CMakeFiles/vinyl_server_lib_autogen_timestamp_deps.dir/build
-.PHONY : vinyl_server_lib_autogen_timestamp_deps/fast
-
-#=============================================================================
-# Target rules for targets named vinyl_server_lib_autogen
-
-# Build rule for target.
-vinyl_server_lib_autogen: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 vinyl_server_lib_autogen
-.PHONY : vinyl_server_lib_autogen
-
-# fast build rule for target.
-vinyl_server_lib_autogen/fast:
-	$(MAKE) $(MAKESILENT) -f server/CMakeFiles/vinyl_server_lib_autogen.dir/build.make server/CMakeFiles/vinyl_server_lib_autogen.dir/build
-.PHONY : vinyl_server_lib_autogen/fast
-
-#=============================================================================
-# Target rules for targets named kyrsah_server_autogen_timestamp_deps
-
-# Build rule for target.
-kyrsah_server_autogen_timestamp_deps: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 kyrsah_server_autogen_timestamp_deps
-.PHONY : kyrsah_server_autogen_timestamp_deps
-
-# fast build rule for target.
-kyrsah_server_autogen_timestamp_deps/fast:
-	$(MAKE) $(MAKESILENT) -f server/CMakeFiles/kyrsah_server_autogen_timestamp_deps.dir/build.make server/CMakeFiles/kyrsah_server_autogen_timestamp_deps.dir/build
-.PHONY : kyrsah_server_autogen_timestamp_deps/fast
-
-#=============================================================================
-# Target rules for targets named kyrsah_server_autogen
-
-# Build rule for target.
-kyrsah_server_autogen: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 kyrsah_server_autogen
-.PHONY : kyrsah_server_autogen
-
-# fast build rule for target.
-kyrsah_server_autogen/fast:
-	$(MAKE) $(MAKESILENT) -f server/CMakeFiles/kyrsah_server_autogen.dir/build.make server/CMakeFiles/kyrsah_server_autogen.dir/build
-.PHONY : kyrsah_server_autogen/fast
 
 #=============================================================================
 # Target rules for targets named vinyl_test
@@ -292,7 +214,7 @@ vinyl_test: cmake_check_build_system
 
 # fast build rule for target.
 vinyl_test/fast:
-	$(MAKE) $(MAKESILENT) -f tests/vinyl_test_src/CMakeFiles/vinyl_test.dir/build.make tests/vinyl_test_src/CMakeFiles/vinyl_test.dir/build
+	$(MAKE) $(MAKESILENT) -f test/vinyl_test_src/CMakeFiles/vinyl_test.dir/build.make test/vinyl_test_src/CMakeFiles/vinyl_test.dir/build
 .PHONY : vinyl_test/fast
 
 #=============================================================================
@@ -305,7 +227,7 @@ vinyl_test_autogen_timestamp_deps: cmake_check_build_system
 
 # fast build rule for target.
 vinyl_test_autogen_timestamp_deps/fast:
-	$(MAKE) $(MAKESILENT) -f tests/vinyl_test_src/CMakeFiles/vinyl_test_autogen_timestamp_deps.dir/build.make tests/vinyl_test_src/CMakeFiles/vinyl_test_autogen_timestamp_deps.dir/build
+	$(MAKE) $(MAKESILENT) -f test/vinyl_test_src/CMakeFiles/vinyl_test_autogen_timestamp_deps.dir/build.make test/vinyl_test_src/CMakeFiles/vinyl_test_autogen_timestamp_deps.dir/build
 .PHONY : vinyl_test_autogen_timestamp_deps/fast
 
 #=============================================================================
@@ -318,56 +240,254 @@ vinyl_test_autogen: cmake_check_build_system
 
 # fast build rule for target.
 vinyl_test_autogen/fast:
-	$(MAKE) $(MAKESILENT) -f tests/vinyl_test_src/CMakeFiles/vinyl_test_autogen.dir/build.make tests/vinyl_test_src/CMakeFiles/vinyl_test_autogen.dir/build
+	$(MAKE) $(MAKESILENT) -f test/vinyl_test_src/CMakeFiles/vinyl_test_autogen.dir/build.make test/vinyl_test_src/CMakeFiles/vinyl_test_autogen.dir/build
 .PHONY : vinyl_test_autogen/fast
 
-server/src/vinyl.o: server/src/vinyl.cpp.o
-.PHONY : server/src/vinyl.o
+#=============================================================================
+# Target rules for targets named catalog_test
+
+# Build rule for target.
+catalog_test: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 catalog_test
+.PHONY : catalog_test
+
+# fast build rule for target.
+catalog_test/fast:
+	$(MAKE) $(MAKESILENT) -f test/catalog_test_src/CMakeFiles/catalog_test.dir/build.make test/catalog_test_src/CMakeFiles/catalog_test.dir/build
+.PHONY : catalog_test/fast
+
+#=============================================================================
+# Target rules for targets named catalog_test_autogen_timestamp_deps
+
+# Build rule for target.
+catalog_test_autogen_timestamp_deps: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 catalog_test_autogen_timestamp_deps
+.PHONY : catalog_test_autogen_timestamp_deps
+
+# fast build rule for target.
+catalog_test_autogen_timestamp_deps/fast:
+	$(MAKE) $(MAKESILENT) -f test/catalog_test_src/CMakeFiles/catalog_test_autogen_timestamp_deps.dir/build.make test/catalog_test_src/CMakeFiles/catalog_test_autogen_timestamp_deps.dir/build
+.PHONY : catalog_test_autogen_timestamp_deps/fast
+
+#=============================================================================
+# Target rules for targets named catalog_test_autogen
+
+# Build rule for target.
+catalog_test_autogen: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 catalog_test_autogen
+.PHONY : catalog_test_autogen
+
+# fast build rule for target.
+catalog_test_autogen/fast:
+	$(MAKE) $(MAKESILENT) -f test/catalog_test_src/CMakeFiles/catalog_test_autogen.dir/build.make test/catalog_test_src/CMakeFiles/catalog_test_autogen.dir/build
+.PHONY : catalog_test_autogen/fast
+
+#=============================================================================
+# Target rules for targets named json_test
+
+# Build rule for target.
+json_test: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 json_test
+.PHONY : json_test
+
+# fast build rule for target.
+json_test/fast:
+	$(MAKE) $(MAKESILENT) -f test/json_test_src/CMakeFiles/json_test.dir/build.make test/json_test_src/CMakeFiles/json_test.dir/build
+.PHONY : json_test/fast
+
+#=============================================================================
+# Target rules for targets named json_test_autogen_timestamp_deps
+
+# Build rule for target.
+json_test_autogen_timestamp_deps: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 json_test_autogen_timestamp_deps
+.PHONY : json_test_autogen_timestamp_deps
+
+# fast build rule for target.
+json_test_autogen_timestamp_deps/fast:
+	$(MAKE) $(MAKESILENT) -f test/json_test_src/CMakeFiles/json_test_autogen_timestamp_deps.dir/build.make test/json_test_src/CMakeFiles/json_test_autogen_timestamp_deps.dir/build
+.PHONY : json_test_autogen_timestamp_deps/fast
+
+#=============================================================================
+# Target rules for targets named json_test_autogen
+
+# Build rule for target.
+json_test_autogen: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 json_test_autogen
+.PHONY : json_test_autogen
+
+# fast build rule for target.
+json_test_autogen/fast:
+	$(MAKE) $(MAKESILENT) -f test/json_test_src/CMakeFiles/json_test_autogen.dir/build.make test/json_test_src/CMakeFiles/json_test_autogen.dir/build
+.PHONY : json_test_autogen/fast
+
+kyrsah_autogen/mocs_compilation.o: kyrsah_autogen/mocs_compilation.cpp.o
+.PHONY : kyrsah_autogen/mocs_compilation.o
 
 # target to build an object file
-server/src/vinyl.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/vinyl_lib.dir/build.make CMakeFiles/vinyl_lib.dir/server/src/vinyl.cpp.o
-.PHONY : server/src/vinyl.cpp.o
+kyrsah_autogen/mocs_compilation.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/kyrsah.dir/build.make CMakeFiles/kyrsah.dir/kyrsah_autogen/mocs_compilation.cpp.o
+.PHONY : kyrsah_autogen/mocs_compilation.cpp.o
 
-server/src/vinyl.i: server/src/vinyl.cpp.i
-.PHONY : server/src/vinyl.i
+kyrsah_autogen/mocs_compilation.i: kyrsah_autogen/mocs_compilation.cpp.i
+.PHONY : kyrsah_autogen/mocs_compilation.i
 
 # target to preprocess a source file
-server/src/vinyl.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/vinyl_lib.dir/build.make CMakeFiles/vinyl_lib.dir/server/src/vinyl.cpp.i
-.PHONY : server/src/vinyl.cpp.i
+kyrsah_autogen/mocs_compilation.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/kyrsah.dir/build.make CMakeFiles/kyrsah.dir/kyrsah_autogen/mocs_compilation.cpp.i
+.PHONY : kyrsah_autogen/mocs_compilation.cpp.i
 
-server/src/vinyl.s: server/src/vinyl.cpp.s
-.PHONY : server/src/vinyl.s
+kyrsah_autogen/mocs_compilation.s: kyrsah_autogen/mocs_compilation.cpp.s
+.PHONY : kyrsah_autogen/mocs_compilation.s
 
 # target to generate assembly for a file
-server/src/vinyl.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/vinyl_lib.dir/build.make CMakeFiles/vinyl_lib.dir/server/src/vinyl.cpp.s
-.PHONY : server/src/vinyl.cpp.s
+kyrsah_autogen/mocs_compilation.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/kyrsah.dir/build.make CMakeFiles/kyrsah.dir/kyrsah_autogen/mocs_compilation.cpp.s
+.PHONY : kyrsah_autogen/mocs_compilation.cpp.s
 
-vinyl_lib_autogen/mocs_compilation.o: vinyl_lib_autogen/mocs_compilation.cpp.o
-.PHONY : vinyl_lib_autogen/mocs_compilation.o
+src/apiclient.o: src/apiclient.cpp.o
+.PHONY : src/apiclient.o
 
 # target to build an object file
-vinyl_lib_autogen/mocs_compilation.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/vinyl_lib.dir/build.make CMakeFiles/vinyl_lib.dir/vinyl_lib_autogen/mocs_compilation.cpp.o
-.PHONY : vinyl_lib_autogen/mocs_compilation.cpp.o
+src/apiclient.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/kyrsah.dir/build.make CMakeFiles/kyrsah.dir/src/apiclient.cpp.o
+.PHONY : src/apiclient.cpp.o
 
-vinyl_lib_autogen/mocs_compilation.i: vinyl_lib_autogen/mocs_compilation.cpp.i
-.PHONY : vinyl_lib_autogen/mocs_compilation.i
+src/apiclient.i: src/apiclient.cpp.i
+.PHONY : src/apiclient.i
 
 # target to preprocess a source file
-vinyl_lib_autogen/mocs_compilation.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/vinyl_lib.dir/build.make CMakeFiles/vinyl_lib.dir/vinyl_lib_autogen/mocs_compilation.cpp.i
-.PHONY : vinyl_lib_autogen/mocs_compilation.cpp.i
+src/apiclient.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/kyrsah.dir/build.make CMakeFiles/kyrsah.dir/src/apiclient.cpp.i
+.PHONY : src/apiclient.cpp.i
 
-vinyl_lib_autogen/mocs_compilation.s: vinyl_lib_autogen/mocs_compilation.cpp.s
-.PHONY : vinyl_lib_autogen/mocs_compilation.s
+src/apiclient.s: src/apiclient.cpp.s
+.PHONY : src/apiclient.s
 
 # target to generate assembly for a file
-vinyl_lib_autogen/mocs_compilation.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/vinyl_lib.dir/build.make CMakeFiles/vinyl_lib.dir/vinyl_lib_autogen/mocs_compilation.cpp.s
-.PHONY : vinyl_lib_autogen/mocs_compilation.cpp.s
+src/apiclient.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/kyrsah.dir/build.make CMakeFiles/kyrsah.dir/src/apiclient.cpp.s
+.PHONY : src/apiclient.cpp.s
+
+src/catalog.o: src/catalog.cpp.o
+.PHONY : src/catalog.o
+
+# target to build an object file
+src/catalog.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/vinyl_core.dir/build.make CMakeFiles/vinyl_core.dir/src/catalog.cpp.o
+.PHONY : src/catalog.cpp.o
+
+src/catalog.i: src/catalog.cpp.i
+.PHONY : src/catalog.i
+
+# target to preprocess a source file
+src/catalog.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/vinyl_core.dir/build.make CMakeFiles/vinyl_core.dir/src/catalog.cpp.i
+.PHONY : src/catalog.cpp.i
+
+src/catalog.s: src/catalog.cpp.s
+.PHONY : src/catalog.s
+
+# target to generate assembly for a file
+src/catalog.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/vinyl_core.dir/build.make CMakeFiles/vinyl_core.dir/src/catalog.cpp.s
+.PHONY : src/catalog.cpp.s
+
+src/main.o: src/main.cpp.o
+.PHONY : src/main.o
+
+# target to build an object file
+src/main.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/kyrsah.dir/build.make CMakeFiles/kyrsah.dir/src/main.cpp.o
+.PHONY : src/main.cpp.o
+
+src/main.i: src/main.cpp.i
+.PHONY : src/main.i
+
+# target to preprocess a source file
+src/main.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/kyrsah.dir/build.make CMakeFiles/kyrsah.dir/src/main.cpp.i
+.PHONY : src/main.cpp.i
+
+src/main.s: src/main.cpp.s
+.PHONY : src/main.s
+
+# target to generate assembly for a file
+src/main.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/kyrsah.dir/build.make CMakeFiles/kyrsah.dir/src/main.cpp.s
+.PHONY : src/main.cpp.s
+
+src/mainwindow.o: src/mainwindow.cpp.o
+.PHONY : src/mainwindow.o
+
+# target to build an object file
+src/mainwindow.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/kyrsah.dir/build.make CMakeFiles/kyrsah.dir/src/mainwindow.cpp.o
+.PHONY : src/mainwindow.cpp.o
+
+src/mainwindow.i: src/mainwindow.cpp.i
+.PHONY : src/mainwindow.i
+
+# target to preprocess a source file
+src/mainwindow.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/kyrsah.dir/build.make CMakeFiles/kyrsah.dir/src/mainwindow.cpp.i
+.PHONY : src/mainwindow.cpp.i
+
+src/mainwindow.s: src/mainwindow.cpp.s
+.PHONY : src/mainwindow.s
+
+# target to generate assembly for a file
+src/mainwindow.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/kyrsah.dir/build.make CMakeFiles/kyrsah.dir/src/mainwindow.cpp.s
+.PHONY : src/mainwindow.cpp.s
+
+src/vinyl.o: src/vinyl.cpp.o
+.PHONY : src/vinyl.o
+
+# target to build an object file
+src/vinyl.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/vinyl_core.dir/build.make CMakeFiles/vinyl_core.dir/src/vinyl.cpp.o
+.PHONY : src/vinyl.cpp.o
+
+src/vinyl.i: src/vinyl.cpp.i
+.PHONY : src/vinyl.i
+
+# target to preprocess a source file
+src/vinyl.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/vinyl_core.dir/build.make CMakeFiles/vinyl_core.dir/src/vinyl.cpp.i
+.PHONY : src/vinyl.cpp.i
+
+src/vinyl.s: src/vinyl.cpp.s
+.PHONY : src/vinyl.s
+
+# target to generate assembly for a file
+src/vinyl.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/vinyl_core.dir/build.make CMakeFiles/vinyl_core.dir/src/vinyl.cpp.s
+.PHONY : src/vinyl.cpp.s
+
+vinyl_core_autogen/mocs_compilation.o: vinyl_core_autogen/mocs_compilation.cpp.o
+.PHONY : vinyl_core_autogen/mocs_compilation.o
+
+# target to build an object file
+vinyl_core_autogen/mocs_compilation.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/vinyl_core.dir/build.make CMakeFiles/vinyl_core.dir/vinyl_core_autogen/mocs_compilation.cpp.o
+.PHONY : vinyl_core_autogen/mocs_compilation.cpp.o
+
+vinyl_core_autogen/mocs_compilation.i: vinyl_core_autogen/mocs_compilation.cpp.i
+.PHONY : vinyl_core_autogen/mocs_compilation.i
+
+# target to preprocess a source file
+vinyl_core_autogen/mocs_compilation.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/vinyl_core.dir/build.make CMakeFiles/vinyl_core.dir/vinyl_core_autogen/mocs_compilation.cpp.i
+.PHONY : vinyl_core_autogen/mocs_compilation.cpp.i
+
+vinyl_core_autogen/mocs_compilation.s: vinyl_core_autogen/mocs_compilation.cpp.s
+.PHONY : vinyl_core_autogen/mocs_compilation.s
+
+# target to generate assembly for a file
+vinyl_core_autogen/mocs_compilation.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/vinyl_core.dir/build.make CMakeFiles/vinyl_core.dir/vinyl_core_autogen/mocs_compilation.cpp.s
+.PHONY : vinyl_core_autogen/mocs_compilation.cpp.s
 
 # Help Target
 help:
@@ -378,27 +498,42 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... test"
+	@echo "... catalog_test_autogen"
+	@echo "... catalog_test_autogen_timestamp_deps"
+	@echo "... json_test_autogen"
+	@echo "... json_test_autogen_timestamp_deps"
 	@echo "... kyrsah_autogen"
 	@echo "... kyrsah_autogen_timestamp_deps"
-	@echo "... kyrsah_server_autogen"
-	@echo "... kyrsah_server_autogen_timestamp_deps"
-	@echo "... vinyl_lib_autogen"
-	@echo "... vinyl_lib_autogen_timestamp_deps"
-	@echo "... vinyl_server_lib_autogen"
-	@echo "... vinyl_server_lib_autogen_timestamp_deps"
+	@echo "... vinyl_core_autogen"
+	@echo "... vinyl_core_autogen_timestamp_deps"
 	@echo "... vinyl_test_autogen"
 	@echo "... vinyl_test_autogen_timestamp_deps"
+	@echo "... catalog_test"
+	@echo "... json_test"
 	@echo "... kyrsah"
-	@echo "... kyrsah_server"
-	@echo "... vinyl_lib"
-	@echo "... vinyl_server_lib"
+	@echo "... vinyl_core"
 	@echo "... vinyl_test"
-	@echo "... server/src/vinyl.o"
-	@echo "... server/src/vinyl.i"
-	@echo "... server/src/vinyl.s"
-	@echo "... vinyl_lib_autogen/mocs_compilation.o"
-	@echo "... vinyl_lib_autogen/mocs_compilation.i"
-	@echo "... vinyl_lib_autogen/mocs_compilation.s"
+	@echo "... kyrsah_autogen/mocs_compilation.o"
+	@echo "... kyrsah_autogen/mocs_compilation.i"
+	@echo "... kyrsah_autogen/mocs_compilation.s"
+	@echo "... src/apiclient.o"
+	@echo "... src/apiclient.i"
+	@echo "... src/apiclient.s"
+	@echo "... src/catalog.o"
+	@echo "... src/catalog.i"
+	@echo "... src/catalog.s"
+	@echo "... src/main.o"
+	@echo "... src/main.i"
+	@echo "... src/main.s"
+	@echo "... src/mainwindow.o"
+	@echo "... src/mainwindow.i"
+	@echo "... src/mainwindow.s"
+	@echo "... src/vinyl.o"
+	@echo "... src/vinyl.i"
+	@echo "... src/vinyl.s"
+	@echo "... vinyl_core_autogen/mocs_compilation.o"
+	@echo "... vinyl_core_autogen/mocs_compilation.i"
+	@echo "... vinyl_core_autogen/mocs_compilation.s"
 .PHONY : help
 
 

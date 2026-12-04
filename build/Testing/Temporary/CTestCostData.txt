@@ -1,0 +1,4 @@
+vinyl_test 1 0.131347
+catalog_test 1 0.0452237
+json_test 1 0.048751
+---

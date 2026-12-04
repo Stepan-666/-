@@ -1,0 +1,1 @@
+/usr/bin/c++ --coverage CMakeFiles/catalog_test.dir/catalog_test_autogen/mocs_compilation.cpp.o CMakeFiles/catalog_test.dir/main.cpp.o CMakeFiles/catalog_test.dir/test_catalog.cpp.o -o catalog_test  ../../libvinyl_core.a /usr/lib/x86_64-linux-gnu/libQt6Test.so.6.4.2 /usr/lib/x86_64-linux-gnu/libQt6Core.so.6.4.2 

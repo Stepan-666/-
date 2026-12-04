@@ -1,0 +1,23 @@
+[
+    {
+        "album": "gruppa krovi",
+        "artist": "kino",
+        "condition": "Отличное",
+        "genre": "rock",
+        "year": 1988
+    },
+    {
+        "album": "A Night at the Opera",
+        "artist": "queeen",
+        "condition": "Удовлетворительное",
+        "genre": "rock",
+        "year": 1975
+    },
+    {
+        "album": "nevermind",
+        "artist": "nirvana",
+        "condition": "Плохое",
+        "genre": "pop",
+        "year": 1991
+    }
+]

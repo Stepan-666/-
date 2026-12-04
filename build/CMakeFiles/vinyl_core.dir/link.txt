@@ -1,0 +1,2 @@
+/usr/bin/ar qc libvinyl_core.a CMakeFiles/vinyl_core.dir/vinyl_core_autogen/mocs_compilation.cpp.o CMakeFiles/vinyl_core.dir/src/vinyl.cpp.o CMakeFiles/vinyl_core.dir/src/catalog.cpp.o
+/usr/bin/ranlib libvinyl_core.a

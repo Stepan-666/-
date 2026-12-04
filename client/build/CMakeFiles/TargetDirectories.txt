@@ -1,5 +1,0 @@
-/home/ubuntu/kyrsah/client/build/CMakeFiles/client.dir
-/home/ubuntu/kyrsah/client/build/CMakeFiles/edit_cache.dir
-/home/ubuntu/kyrsah/client/build/CMakeFiles/rebuild_cache.dir
-/home/ubuntu/kyrsah/client/build/CMakeFiles/client_autogen_timestamp_deps.dir
-/home/ubuntu/kyrsah/client/build/CMakeFiles/client_autogen.dir

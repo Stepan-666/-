@@ -1,2 +1,0 @@
-/usr/bin/ar qc libvinyl_server_lib.a CMakeFiles/vinyl_server_lib.dir/vinyl_server_lib_autogen/mocs_compilation.cpp.o CMakeFiles/vinyl_server_lib.dir/src/vinyl.cpp.o CMakeFiles/vinyl_server_lib.dir/src/catalog.cpp.o
-/usr/bin/ranlib libvinyl_server_lib.a
